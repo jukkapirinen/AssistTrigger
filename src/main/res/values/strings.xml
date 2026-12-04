@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AssistTrigger</string>
+    <string name="settings_app_name">AssistTrigger Settings</string>
+    <string name="shortcut_settings_short">Settings</string>
+    <string name="settings_subtitle">Configure how AssistTrigger launches your default digital assistant. Changes are saved automatically.</string>
+    <string name="section_trigger_mode">Trigger Behavior</string>
+    <string name="mode_home_long_press">Home Long-Press (Voice listening)</string>
+    <string name="mode_power_long_press">Power Long-Press (Voice listening)</string>
+    <string name="mode_assist_button">Physical Assist Button</string>
+    <string name="mode_corner_gesture">Corner Swipe Gesture</string>
+    <string name="mode_passive_overlay">Default Overlay (No voice auto-start)</string>
+    <string name="mode_action_assist">Direct ACTION_ASSIST Intent</string>
+    <string name="btn_test_trigger">Test Trigger</string>
+    <string name="btn_default_assistant_settings">Default Digital Assistant Settings</string>
+    <string name="error_open_settings">Could not open Android Settings</string>
+    <string name="saved_default">Saved as default</string>
+</resources>
