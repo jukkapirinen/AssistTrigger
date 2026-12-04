@@ -17,6 +17,14 @@ Lightweight Android helper app (`com.local.geminiassist`) designed for Android h
   - Tap **Default Digital Assistant Settings** to open Android's assistant picker (`Settings.ACTION_VOICE_INPUT_SETTINGS`, falling back to `Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS`).
 - **Zero permissions**: No `AccessibilityService` or sensitive permissions, so it sideloads cleanly without triggering Google Play Protect's Enhanced Fraud Protection.
 
+## Screenshots
+
+### Assistant Overlay (DUDU7)
+![Gemini overlay triggered on DUDU7](docs/screenshots/gemini-overlay.png)
+
+### AssistTrigger Settings
+![AssistTrigger Settings screen](docs/screenshots/settings.png)
+
 ## Building
 
 ```bash
