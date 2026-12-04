@@ -24,3 +24,18 @@ Lightweight Android helper app (`com.local.geminiassist`) designed for Android h
 ```
 
 Produces a signed `AssistTrigger.apk` in the project root.
+
+## GitHub Actions & Releases
+
+`.github/workflows/release.yml` automatically builds `AssistTrigger.apk` on every push to `main` and publishes a GitHub Release with the APK attached whenever a `v*` tag is pushed:
+
+```bash
+git tag v1.7
+git push origin v1.7
+```
+
+To sign CI releases with your local keystore (so future releases upgrade in place without uninstalling), add a repository secret named `KEYSTORE_BASE64` containing the output of:
+
+```bash
+base64 -w 0 keystore/geminiassist.jks
+```
